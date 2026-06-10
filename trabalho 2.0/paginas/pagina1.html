@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pagina 1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!--Menu-->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+    <img src="../icon/logo cars.png" alt="Logo" width="100" height="100" style="border-radius: 50%;"> Elite Cars
+</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Início</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="./pagina1.html">Catálogo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pagina2.html">Contato</a>
+            </li>
+            <li class="nav-item">
+               <a class="nav-link" href="./equipe.html">Equipe</a>
+              </li>
+              <li class="nav-item">
+              <a class="nav-link" href="./financiamento.html">Financiamento</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Marcas
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Ferrari</a></li>
+                <li><a class="dropdown-item" href="#">Lamborghini</a></li>
+                <li><a class="dropdown-item" href="#">Porsche</a></li>
+                <li><a class="dropdown-item" href="#">Bentley</a></li>
+                <li><a class="dropdown-item" href="#">McLaren</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Ver todas</a></li>
+              </ul>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Pesquisar modelo..." aria-label="Search"/>
+            <button class="btn btn-warning" type="submit">Pesquisar</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!--Acordion-->
+    <div class="container mt-4">
+      <h4 class="text-warning mb-3">Perguntas Frequentes</h4>
+      <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+              Como funciona a importação?
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              A Elite Cars cuida de todo o processo de importação, desde a compra no exterior até a entrega na sua porta. Trabalhamos com documentação completa e seguro internacional.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              Quais marcas vocês trabalham?
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Trabalhamos com as principais marcas do mercado de luxo: Ferrari, Lamborghini, Porsche, Bentley, McLaren e outras sob consulta.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+              Vocês oferecem financiamento?
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+              Sim! Temos parceiros financeiros especializados em veículos de alto padrão. Entre em contato para simular as melhores condições para o seu perfil.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+   <!--Card-->
+    <div class="container mt-5">
+      <h4 class="text-warning mb-3">Destaques do Catálogo</h4>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card card-escuro">
+            <img src="../img/ferrari spider.jpg" class="card-img-top" alt="Ferrari">
+            <div class="card-body">
+              <h5 class="card-title text-warning">Ferrari Roma Spider</h5>
+              <p class="card-text">620 cv · V8 Biturbo · 0–100 em 3,4s</p>
+              <a href="../index.html" class="btn btn-warning">Ver mais</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card-escuro">
+            <img src="../img/Lamborghini Huracan.jpg" class="card-img-top" alt="Lamborghini">
+            <div class="card-body">
+              <h5 class="card-title text-warning">Lamborghini Huracán</h5>
+              <p class="card-text">640 cv · V10 · 0–100 em 2,9s</p>
+              <a href="../index.html" class="btn btn-warning">Ver mais</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card-escuro">
+            <img src="../img/911.jpg" class="card-img-top" alt="Porsche">
+            <div class="card-body">
+              <h5 class="card-title text-warning">Porsche 911 GT3 RS</h5>
+              <p class="card-text">525 cv · Flat-six · 0–100 em 3,2s</p>
+              <a href="../index.html" class="btn btn-warning">Ver mais</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card-escuro">
+            <img src="../img/Bentley.jpg" class="card-img-top" alt="Bentley">
+            <div class="card-body">
+              <h5 class="card-title text-warning">Bentley Continental GT</h5>
+              <p class="card-text">635 cv · W12 Biturbo · 0–100 em 3,6s</p>
+              <a href="../index.html" class="btn btn-warning">Ver mais</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card card-escuro">
+            <img src="../img/mclaren 720s.jpg" class="card-img-top" alt="McLaren">
+            <div class="card-body">
+              <h5 class="card-title text-warning">McLaren 720S</h5>
+              <p class="card-text">720 cv · V8 Biturbo · 0–100 em 2,9s</p>
+              <a href="../index.html" class="btn btn-warning">Ver mais</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Modal-->
+    <div class="container mt-5">
+      <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#exampleModal">
+        Agendar Test Drive
+      </button>
+    </div>
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content modal-escuro">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5 text-warning" id="exampleModalLabel">Agendar Test Drive</h1>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>Preencha seus dados e entraremos em contato para confirmar o agendamento.</p>
+            <input type="text" class="form-control mb-2" placeholder="Seu nome">
+            <input type="tel" class="form-control mb-2" placeholder="Seu telefone">
+            <select class="form-select">
+              <option selected>Escolha o modelo</option>
+              <option>Ferrari Roma Spider</option>
+              <option>Lamborghini Huracán</option>
+              <option>Porsche 911 GT3 RS</option>
+               <option>Bentley Continental GT</option>
+                <option>McLaren 720S</option>
+            </select>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+            <button type="button" class="btn btn-warning">Confirmar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+   <!--Footer-->
+<footer class="footer-bg mt-5">
+  <div class="container">
+    <div class="row py-5">
+      <div class="col-md-4 mb-4">
+        <h5 class="footer-titulo">Elite Cars</h5>
+        <p>Importados de luxo em Brasília. Mais de 15 anos trazendo os melhores veículos do mundo para o Brasil.</p>
+        <div class="mt-3">
+          <a href="#" class="text-warning me-3"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="#" class="text-warning me-3"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#" class="text-warning me-3"><i class="fab fa-whatsapp fa-lg"></i></a>
+          <a href="#" class="text-warning me-3"><i class="fab fa-youtube fa-lg"></i></a>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="footer-titulo">Navegação</h5>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-2">
+            <a href="../index.html" class="nav-link p-0 text-body-secondary">Início</a>
+          </li>
+          <li class="nav-item mb-2">
+            <a href="./pagina1.html" class="nav-link p-0 text-body-secondary">Catálogo</a>
+          </li>
+          <li class="nav-item mb-2">
+            <a href="./pagina2.html" class="nav-link p-0 text-body-secondary">Contato</a>
+          </li>
+          <li class="nav-item mb-2">
+            <a href="./equipe.html" class="nav-link p-0 text-body-secondary">Equipe</a>
+          </li>
+           <li class="nav-item mb-2">
+            <a href="./financiamento.html" class="nav-link p-0 text-body-secondary">Financiamento</a>
+          </li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="footer-titulo">Contato</h5>
+        <p>
+          (61) 9 9999-0000<br>
+          contato@elitecars.com.br<br>
+          Brasília – DF<br>
+          Seg–Sex: 9h às 19h
+        </p>
+      </div>
+    </div>
+    <div class="border-top border-secondary pt-3 text-center">
+      <p class="text-secondary">© 2025 Elite Cars. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+<script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+/* Geral */
+body {
+    background-color: #111;
+    color: #f0f0f0;
+}
+/* Navbar */
+.navbar {
+    background-color: #1c1600;
+    border-bottom: 2px solid #c9a84c;
+}
+.navbar-brand img {
+    background-color: #c9a84c !important;
+    padding: 4px;
+    border-radius: 6px;
+}
+.navbar-brand {
+    color: #c9a84c !important;
+    font-weight: bold;
+}
+.dropdown-menu {
+    background-color: #1a1a1a;
+    border: 1px solid #c9a84c;
+}
+.dropdown-item {
+    color: #ddd;
+}
+.dropdown-item:hover {
+    background-color: #2a2a2a;
+    color: #c9a84c;
+}
+/* Carrossel */
+.carousel-item img {
+    height: 500px;
+    object-fit: contain;
+    object-position: center;
+    background-color: #111;
+    filter: brightness(1.0);
+}
+.carousel-caption h2 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+.carousel-caption p {
+    color: #aaa;
+}
+/* Acordeão */
+.accordion-button {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+}
+.accordion-button:not(.collapsed) {
+    background-color: #c9a84c;
+    color: #111;
+}
+.accordion-item {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    color: #aaa;
+}
+/* Card */
+.card-escuro {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    color: #aaa;
+}
+.card-escuro .card-img-top {
+    height: 200px;
+    object-fit: contain;
+    object-position: center;
+    background-color: #111;
+}
+/* Modal */
+.modal-escuro {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    border: 1px solid #c9a84c;
+}
+.modal-escuro .form-control,
+.modal-escuro .form-select {
+    background-color: #2a2a2a;
+    color: #f0f0f0;
+    border: 1px solid #444;
+}
+/* Lista de Grupos */
+.list-group-escuro {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    border: 1px solid #333;
+}
+.list-group-escuro.active {
+    background-color: #c9a84c;
+    border-color: #c9a84c;
+    color: #111;
+}
+/* Paginação */
+.paginacao {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    border: 1px solid #333;
+}
+.paginacao:hover {
+    background-color: #c9a84c;
+    color: #111;
+    border-color: #c9a84c;
+}
+/* Formulário */
+.form-control,
+.form-select {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    border: 1px solid #333;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    border-color: #c9a84c;
+    box-shadow: none;
+}
+.form-control::placeholder {
+    color: #666;
+}
+.form-label {
+    color: #aaa;
+}
+.input-group-text {
+    background-color: #2a2a2a;
+    color: #c9a84c;
+    border: 1px solid #333;
+}
+/* Financiamento */
+.banner-financiamento {
+    background: linear-gradient(135deg, #1a1a1a, #2a1f00, #1a1a1a);
+    border-bottom: 2px solid #c9a84c;
+    padding: 60px 0;
+}
+/* Footer */
+.footer-bg {
+    background-color: #1a1a1a;
+    border-top: 2px solid #c9a84c;
+    color: #c9a84c;
+}
+.footer-titulo {
+    color: #c9a84c;
+}
+.footer-bg a:hover {
+    color: #fff;
+}
+.footer-bg p,
+.footer-bg .nav-link {
+    color: #c9a84c !important;
+}
